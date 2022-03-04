@@ -9,7 +9,7 @@
 | Preetham GR | 01FE19BAR011 |
 | Shreehari Divate | 01FE19BAR006 |
 | B Ganesh | 01FE19BAR007 |
-| Purakram Patel | 01FE19BAR004 |  
+| Purakaram Patel | 01FE19BAR004 |  
 
 ## Guide : 
 Dr. Jyoti Bali

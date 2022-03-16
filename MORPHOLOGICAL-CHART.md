@@ -3,7 +3,7 @@
 | MICROCONTROLLER | ADXL311JE | ATmega32 | PIC32 |   |   |
 | GYROSCOPR | MPU-6050 | ADXR150 | LISY300 | Silicon sensing CRS.03-02 |
 | ACCELEROMETER | BMA180 | Mpu 6050 |  |   |   |
-| ENCODER |   |    |   |    |    |
+| ENCODER | Ball mouse|    |   |    |    |
 | MOTOR CONTROLLER | Pololu TB6612FNG |   |    |    |    |
 | MOTORS | Stepper | DC motor | Motor drive L298N | 12V merkle korff |   |
 | BATTERY | 12V | 5V | Electric drill 9.6v |   |   |

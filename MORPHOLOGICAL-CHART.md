@@ -8,7 +8,7 @@
 | MOTORS | Stepper | DC motor | Motor drive L298N | 12V merkle korff |   |
 | BATTERY | 12V | 5V | Electric drill 9.6v |   |   |
 | WHEELS | Toy tractor | Rubber tires | plastic wheels | Thermal Plastic |   |
-| BLUETOOTH SERIALPORT CONVERTER |   |    |    |    |    |
+| BLUETOOTH SERIALPORT CONVERTER |   hc - 05 |    |    |    |    |
 | BATTERY | Nickel-metal hydrid(NiMH) | Lead-acid | Alkaline | Zinc based |  |
 | SENSORS | IR Sensor | ultrasonic sensor | mpu6050 | mems based sensor |   |
 | BOTTOM PLATFORM | EMT Straps |  |   |   |    |

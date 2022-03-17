@@ -12,3 +12,5 @@
 | BATTERY | Nickel-metal hydrid(NiMH) | Lead-acid | Alkaline | Zinc based |  |
 | SENSORS | IR Sensor | ultrasonic sensor | mpu6050 | mems based sensor | US-020 URS Sensor |
 | BOTTOM PLATFORM | EMT Straps |  |   |   |    |
+
+# Function Structure Diagram

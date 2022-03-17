@@ -14,3 +14,6 @@
 | BOTTOM PLATFORM | EMT Straps |  |   |   |    |
 
 # Function Structure Diagram
+![black box](https://user-images.githubusercontent.com/54506619/158845605-01a88958-bdf8-442f-98a8-ad99de0e188c.jpeg)
+![glass box](https://user-images.githubusercontent.com/54506619/158845649-46363cf5-8f89-4cb7-aad2-a710c8207e02.jpeg)
+

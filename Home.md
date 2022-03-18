@@ -1,5 +1,5 @@
 ## Need statement : 
-## There is a need to build a mechanism that teaches engineering students the subjects which includes Robot kinematics, Dynamics, Modeling and Simulation of Two Wheel Self Balancing Robot.
+### There is a need to build a mechanism that teaches engineering students the subjects which includes Robot kinematics, Dynamics, Modeling and Simulation of Two Wheel Self Balancing Robot.
 
 ## Team members : 
 

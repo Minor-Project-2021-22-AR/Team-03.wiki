@@ -1,7 +1,7 @@
-## Need statement : 
+## Need statement :-
 There is a need to build a mechanism that teaches engineering students the subjects which includes Robot kinematics, Dynamics, Modeling and Simulation of Two Wheel Self Balancing Robot.
 
-## Team members : 
+## Team members :-
 
 | Name | USN |
 |--------|-------|
@@ -11,5 +11,5 @@ There is a need to build a mechanism that teaches engineering students the subje
 | B Ganesh | 01FE19BAR007 |
 | Purakaram Patel | 01FE19BAR004 |  
 
-## Guide : 
+## Guide :-
 Dr. Jyoti Bali

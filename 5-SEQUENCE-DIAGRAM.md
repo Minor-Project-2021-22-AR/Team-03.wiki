@@ -1,0 +1,1 @@
+![SEQUENCE DIAGRAM](https://user-images.githubusercontent.com/54506619/156779277-0d1c6cf8-660f-477e-ba5a-adcdfc3f174e.png)

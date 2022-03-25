@@ -13,4 +13,6 @@
 
 # CONCEPT SCORING
 
-![scoring](https://user-images.githubusercontent.com/54506619/159108267-20596eb0-ae3d-43c2-b885-cd9f3fb2454b.png)
+![screening 2](https://user-images.githubusercontent.com/97654852/160099473-d5409fd1-e24e-4217-85f1-d9cd777fb22f.png)
+
+

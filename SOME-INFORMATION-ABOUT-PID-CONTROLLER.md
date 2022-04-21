@@ -2,4 +2,8 @@ A proportional–integral–derivative controller (PID controller or three-term 
 
 In practical terms, PID automatically applies an accurate and responsive correction to a control function. An everyday example is the cruise control on a car, where ascending a hill would lower speed if constant engine power were applied. The controller's PID algorithm restores the measured speed to the desired speed with minimal delay and overshoot by increasing the power output of the engine in a controlled manner.
 
-![](https://en.wikipedia.org/wiki/File:PID_varyingP.jpg)
+![PID_varyingP](https://user-images.githubusercontent.com/97654852/164390248-4b3fc998-9418-49be-a650-a4342f94969e.jpg)
+![Change_with_Ki](https://user-images.githubusercontent.com/97654852/164390384-b7e7fdde-d406-48f3-bbea-c60a93132c16.png)
+![Change_with_Kd](https://user-images.githubusercontent.com/97654852/164390440-6955986b-af4e-4f15-824a-fb13b1c4db0a.png)
+
+
